@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Cup 2026 - Super Hub</title>
+<style>
+  body { margin: 0; padding: 0; background: #070913; color: #fff; font-family: sans-serif; text-align: center; background-image: radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px), radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px); background-size: 550px 550px, 350px 350px; background-position: 0 0, 40px 60px; animation: stars 60s linear infinite; }
+  @keyframes stars { from { background-position: 0 0, 40px 60px; } to { background-position: 550px 550px, 590px 610px; } }
+  .autor-box { background: linear-gradient(45deg, #ff007f, #7f00ff); padding: 15px; margin: 20px auto; width: 85%; border-radius: 10px; box-shadow: 0 0 15px #ff007f; font-weight: bold; font-size: 18px; text-shadow: 0 0 5px #fff; }
+  h1 { color: #00f0ff; text-shadow: 0 0 10px #00f0ff; margin: 20px 0; font-size: 26px; }
+  .sekcja { background: rgba(17, 20, 36, 0.9); border: 2px solid #00f0ff; border-radius: 12px; margin: 20px auto; padding: 20px; width: 85%; box-shadow: 0 0 10px rgba(0,240,255,0.2); backdrop-filter: blur(5px); }
+  h3 { margin: 0 0 15px 0; color: #00f0ff; font-size: 20px; border-bottom: 1px solid rgba(0,240,255,0.3); padding-bottom: 5px; }
+  input { width: 80%; padding: 8px; margin: 5px 0; background: #1b1f38; border: 1px solid #00f0ff; color: #fff; border-radius: 5px; text-align: center; }
+  button { background: #00f0ff; color: #000; border: none; padding: 10px 20px; font-weight: bold; border-radius: 5px; margin-top: 5px; width: 85%; transition: 0.2s; cursor: pointer; }
+  button:active { transform: scale(0.95); }
+  #wynik { font-size: 20px; color: #ff007f; font-weight: bold; margin-top: 10px; text-shadow: 0 0 5px #ff007f; }
+  ul { text-align: left; margin: 0; padding-left: 20px; }
+  li { margin: 10px 0; line-height: 1.5; font-size: 15px; }
+  .podswietlenie { color: #ffea00; font-weight: bold; }
+  
+  /* Style dla nowego Wielkiego Quizu */
+  .quiz-kontener { padding: 10px; text-align: center; }
+  #quiz-pytanie { font-size: 18px; margin-bottom: 15px; font-weight: bold; color: #fff; }
+  .opcja-btn { background: #1b1f38; color: #00f0ff; border: 1px solid #00f0ff; margin: 8px auto; width: 90%; padding: 12px; display: block; border-radius: 8px; font-size: 15px; text-align: center; transition: 0.2s; }
+  .opcja-btn:active { background: #00f0ff; color: #000; }
+  #nr-pytania { font-size: 13px; color: #aaa; margin-bottom: 5px; }
+</style>
+</head>
+<body>
+
+  <h1>&#9917; WORLD CUP 2026 SUPER HUB &#9917;</h1>
+  
+  <div class="autor-box">
+    PROJEKT WYKONANY PRZEZE MNIE!
+  </div>
+
+  <!-- LICZNIK -->
+  <div class="sekcja">
+    <h3>&#128336; Odliczanie do Świata Emocji (Mundial 2026)</h3>
+    <div id="odliczanie">Ładowanie licznika...</div>
+  </div>
+
+  <!-- SEKCJA 1: CIEKAWOSTKI O TURNIEJU 2026 -->
+  <div class="sekcja">
+    <h3>&#128293; Wielkie Ciekawostki o Turnieju 2026</h3>
+    <ul>
+      <li><span class="podswietlenie">Rekordowa liczba meczów:</span> Zamiast dotychczasowych 64 spotkań, na tym turnieju zobaczymy aż <span class="podswietlenie">104 mecze</span>! To oznacza prawie miesiąc ciągłego oglądania futbolu.</li>
+      <li><span class="podswietlenie">Gigantyczne odległości:</span> Turniej rozegra się w 16 miastach. Piłkarze będą musieli latać między Vancouver w Kanadzie, Nowym Jorkiem w USA a Mexico City w Meksyku, zmieniając strefy czasowe!</li>
+      <li><span class="podswietlenie">Brak tradycyjnych grup:</span> Z powodu 48 zespołów, awans do fazy pucharowej uzyskają nie tylko dwie najlepsze drużyny z każdej grupy, ale też 8 najlepszych zespołów z trzecich miejsc.</li>
+      <li><span class="podswietlenie">Stadiony przyszłości:</span> Większość meczów odbędzie się na gigantycznych stadionach do futbolu amerykańskiego, które na czas turnieju zostaną wyposażone w ultranowoczesne, naturalne murawy.</li>
+    </ul>
+  </div>
+
+  <!-- SEKCJA 2: NAJLEPSI STRZELCY W HISTORII -->
+  <div class="sekcja">
+    <h3>&#128053; Legendarni Strzelcy i Rekordy Goli</h3>
+    <ul>
+      <li><span class="podswietlenie">Miroslav Klose (Niemcy):</span> Absolutny król strzelców w historii Mistrzostw Świata. Zdobył łącznie aż <span class="podswietlenie">16 bramek</span> na czterech różnych turniejach!</li>
+      <li><span class="podswietlenie">Ronaldo Luis Nazario (Brazylia):</span> Legendarny "Il Fenomeno" ma na swoim koncie <span class="podswietlenie">15 goli</span>. Przez lata był postrachem wszystkich bramkarzy globu.</li>
+      <li><span class="podswietlenie">Gerd Müller (Niemcy):</span> Genialny napastnik, który strzelił <span class="podswietlenie">14 bramek</span>, potrzebując na to zaledwie dwóch turniejów!</li>
+      <li><span class="podswietlenie">Just Fontaine (Francja):</span> Rekordzista nie do pobicia. Strzelił aż <span class="podswietlenie">13 goli na jednym turnieju</span> w 1958 roku! Wyczyn absolutnie kosmiczny.</li>
+      <li><span class="podswietlenie">Kylian Mbappé i Leo Messi:</span> Mbappé ma już 12 goli, a Messi 13. Turniej w 2026 roku może być dla nich okazją do pobicia rekordu wszech czasów Miroslava Klose!</li>
+    </ul>
+  </div>
+
+  <!-- SEKCJA 3: NIEZWYKŁE STATYSTYKI MUNDIALI -->
+  <div class="sekcja">
+    <h3>&#128138; Niewiarygodne Fakty, o Których Nie Miałeś Pojęcia</h3>
+    <ul>
+      <li><span class="podswietlenie">Najszybszy gol:</span> Hakan Şükür z Turcji strzelił bramkę w <span class="podswietlenie">11. sekundzie</span> meczu przeciwko Korei Południowej w 2002 roku! Wyobrażasz sobie?</li>
+      <li><span class="podswietlenie">Najstarszy piłkarz:</span> Essam El-Hadary, bramkarz Egiptu, zagrał na Mundialu w Rosji mając aż <span class="podswietlenie">45 lat i 161 dni</span>! Z obrony rzutów karnych uczynił sztukę.</li>
+      <li><span class="podswietlenie">Najwięcej kartek:</span> Słynna "Bitwa o Norymbergę" w 2006 roku (mecz Portugalia - Holandia). Sędzia pokazał aż <span class="podswietlenie">16 żółtych i 4 czerwone kartki</span>! Na boisku trwała prawdziwa wojna.</li>
+      <li><span class="podswietlenie">Król trofeów:</span> Jedynym krajem, który grał na absolutnie każdym turnieju i wygrał puchar aż 5 razy, jest Brazylia.</li>
+    </ul>
+  </div>
+
+  <!-- Twój super symulator (nienaruszony) -->
+  <div class="sekcja">
+    <h3>&#127918; Ekspresowy Symulator Meczu</h3>
+    <input type="text" id="druzyna1" placeholder="Wpisz pierwszą drużynę">
+    <input type="text" id="druzyna2" placeholder="Wpisz drugą drużynę">
+    <button onclick="symulujMecz()">LOSUJ WYNIK SPOTKANIA</button>
+    <div id="wynik">...</div>
+  </div>
+
+  <!-- NOWOŚĆ: INTERAKTYWNY GIGANT QUIZ (10 PYTAŃ) -->
+  <div class="sekcja">
+    <h3>&#129300; Wielki Quiz Wiedzy o Mundialach</h3>
+    <div class="quiz-kontener">
+      <div id="nr-pytania">Pytanie 1 z 10</div>
+      <div id="quiz-pytanie">Ładowanie pytania...</div>
+      <div id="quiz-opcje"></div>
+    </div>
+  </div>
+
+<script>
+  // Twój niezawodny symulator meczu
+  function symulujMecz() {
+    var d1 = document.getElementById('druzyna1').value || "Gospodarze";
+    var d2 = document.getElementById('druzyna2').value || "Goście";
+    var g1 = Math.floor(Math.random() * 5);
+    var g2 = Math.floor(Math.random() * 5);
+    document.getElementById('wynik').innerHTML = "&#127937; " + d1 + " " + g1 + " : " + g2 + " " + d2;
+  }
+
+  // Odliczanie czasu na żywo do Mundialu 2026
+  function odliczaj() {
+    var dataMundialu = new Date("Jun 11, 2026 18:00:00").getTime();
+    var teraz = new Date().getTime();
+    var roznica = dataMundialu - teraz;
+    
+    var dni = Math.floor(roznica / (1000 * 60 * 60 * 24));
+    var godziny = Math.floor((roznica % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minuty = Math.floor((roznica % (1000 * 60 * 60)) / (1000 * 60));
+    var sekundy = Math.floor((roznica % (1000 * 60)) / 1000);
+    
+    document.getElementById("odliczanie").innerHTML = dni + " dni " + godziny + "g " + minuty + "m " + sekundy + "s";
+  }
+  setInterval(odliczaj, 1000);
+  odliczaj();
+
+  // SYSTEM NOWEGO QUIZU NA 10 PYTAŃ
+  var pytania = [
+    { p: "Kt&oacute;ry kraj zorganizuje Mundial 2026 razem z USA i Kanad&aogonek;?", o: ["Brazylia", "Meksyk", "Argentyna", "Jamajka"], odf: 1 },
+    { p: "Ile dru&zdot;yn &lstroke;&aogonek;cznie zagra na Mundialu w 2026 roku?", o: ["32", "40", "48", "64"], odf: 2 },
+    { p: "Kto jest najlepszym strzelcem w historii Mistrzostw &Sacute;wiata?", o: ["Ronaldo", "Miroslav Klose", "Leo Messi", "Pele"], odf: 1 },
+    { p: "Kt&oacute;ry kraj wygra&lstrok; najwi&eogon;cej tytu&lstrok;&oacute;w mistrza &sacute;wiata (5 razy)?", o: ["Niemcy", "W&lstroke;ochy", "Francja", "Brazylia"], odf: 3 },
+    { p: "Ile goli na jednym turnieju (w 1958 roku) strzeli&lstrok; rekordzista Just Fontaine?", o: ["10 goli", "13 goli", "15 goli", "18 goli"], odf: 1 },
+    { p: "W kt&oacute;rej sekundzie meczu pad&lstrok; najszybszy gol w historii Mundialu?", o: ["W 11. sekundzie", "W 25. sekundzie", "W 40. sekundzie", "W 1. minucie"], odf: 0 },
+    { p: "Ile &lstrok;&aogonek;cznie mecz&oacute;w zostanie rozegranych podczas turnieju w 2026 roku?", o: ["64 mecze", "82 mecze", "104 mecze", "120 mecz&oacute;w"], odf: 2 },
+    { p: "Ile lat mia&lstrok; najstarszy pi&lstrok;karz, kt&oacute;ry zagra&lstrok; na Mundialu (Essam El-Hadary)?", o: ["39 lat", "42 lata", "45 lat", "50 lat"], odf: 2 },
+    { p: "W kt&oacute;rym mie&sacute;cie odb&eogon;dzie si&eogon; wielki fina&lstrok; Mundialu 2026?", o: ["Los Angeles", "Nowy Jork", "Meksyk", "Miami"], odf: 1 },
+    { p: "Jak cz&eogon;sto odbywaj&aogonek; si&eogon; Mistrzostwa &Sacute;wiata w pi&lstrok;ce no&zdot;nej?", o: ["Co 2 lata", "Co 3 lata", "Co 4 lata", "Co 5 lat"], odf: 2 }
+  ];
+
+  var aktualnePytanie = 0;
+  var punkty = 0;
+
+  function zaladujPytanie() {
+    if (aktualnePytanie < pytania.length) {
+      document.getElementById("nr-pytania").innerHTML = "Pytanie " + (aktualnePytanie + 1) + " z " + pytania.length;
+      document.getElementById("quiz-pytanie").innerHTML = pytania[aktualnePytanie].p;
+      
+      var opcjeHtml = "";
+      for (var i = 0; i < pytania[aktualnePytanie].o.length; i++) {
+        opcjeHtml += "<button class='opcja-btn' onclick='sprawdzOdpowiedz(" + i + ")'>" + pytania[aktualnePytanie].o[i] + "</button>";
+      }
+      document.getElementById("quiz-opcje").innerHTML = opcjeHtml;
+    } else {
+      pokazWynikKoncowy();
+    }
+  }
+
+  function sprawdzOdpowiedz(wybranyIndeks) {
+    if (wybranyIndeks === pytania[aktualnePytanie].odf) {
+      punkty++;
+    }
+    aktualnePytanie++;
+    zaladujPytanie();
+  }
+
+  function pokazWynikKoncowy() {
+    document.getElementById("nr-pytania").innerHTML = "<span style='color:#ffea00; font-weight:bold;'>KONIEC QUIZU!</span>";
+    
+    var ocena = "";
+    if (punkty === 10) { ocena = "&#129351; Genialnie! Jeste&sacute; absolutnym mistrzem i ekspertem mundiali! Sz&oacute;stka z plusem!"; }
+    else if (punkty >= 7) { ocena = "&#128079; Super wynik! Masz ogromn&aogonek; wiedz&eogon; kibica!"; }
+    else if (punkty >= 5) { ocena = "&#128077; Dobrze! Znasz podstawowe fakty."; }
+    else { ocena = "&#128064; Musisz jeszcze doczyta&cacute; ciekawostki z mojej strony i spr&oacute;bowa&cacute; ponownie!"; }
+
+    document.getElementById("quiz-pytanie").innerHTML = "Tw&oacute;j wynik to: <span style='color:#00f0ff; font-size:24px;'>" + punkty + " / " + pytania.length + "</span>";
+    document.getElementById("quiz-opcje").innerHTML = "<div style='margin-top:15px; font-size:16px; line-height:1.4;'>" + ocena + "</div><br><button onclick='resetujQuiz()' style='width:60%; background:#ff007f; color:#fff; box-shadow:0 0 10px #ff007f;'>ZAGRAJ JESZCZE RAZ</button>";
+  }
+
+  function resetujQuiz() {
+    aktualnePytanie = 0;
+    punkty = 0;
+    zaladujPytanie();
+  }
+
+  // Start quizu przy ładowaniu strony
+  zaladujPytanie();
+</script>
+
+</body>
+</html>
